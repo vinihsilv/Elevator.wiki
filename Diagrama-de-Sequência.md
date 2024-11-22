@@ -1,1 +1,5 @@
-.
+![UC01 drawio](https://github.com/user-attachments/assets/7ca7c1ef-52d6-416f-ab1d-1d7fb4152498)
+![UC04 drawio(1)](https://github.com/user-attachments/assets/5c13194e-3ffd-4908-82cf-7b6914666406)
+![UC06 drawio](https://github.com/user-attachments/assets/422550c8-c63c-4b2c-9538-25bacd34c2ae)
+![UC11 drawio](https://github.com/user-attachments/assets/10c542c1-9b2b-4719-a955-1b2f142d27bb)
+![UC12 drawio](https://github.com/user-attachments/assets/52339c5e-ede7-4d8d-b9e1-e242340febdc)
